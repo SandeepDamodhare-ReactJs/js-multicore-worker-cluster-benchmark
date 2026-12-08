@@ -1,0 +1,11 @@
+{
+  "name": "js-multicore-worker-cluster-benchmark",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Multi-Core JavaScript Execution Topologies Benchmark: node:cluster, worker_threads (MessagePort vs. SharedArrayBuffer + Atomics)",
+  "scripts": {
+    "bench": "node bench/run_benchmark.mjs",
+    "analyze": "python bench/analyze_results.py"
+  }
+}
